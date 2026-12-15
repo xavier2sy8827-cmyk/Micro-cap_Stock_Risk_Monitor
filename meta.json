@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14 09:08:17",
+  "generated_at": "2026-12-15 06:21:38",
   "source": "tushare",
   "slice_start": "2016-01-04",
   "slice_end": "2026-10-20",
@@ -13,7 +13,7 @@
   "calls": {
     "calls": {
       "trade_cal": 3,
-      "daily": 180,
+      "daily": 181,
       "daily_basic": 180,
       "stock_st": 180,
       "margin_detail": 180,
@@ -22,11 +22,11 @@
       "stock_basic": 3,
       "namechange": 2,
       "index_classify": 2,
-      "index_member": 59
+      "index_member": 31
     },
     "attempts": {
       "trade_cal": 3,
-      "daily": 180,
+      "daily": 181,
       "daily_basic": 180,
       "stock_st": 180,
       "margin_detail": 180,
@@ -35,10 +35,10 @@
       "stock_basic": 3,
       "namechange": 2,
       "index_classify": 2,
-      "index_member": 59
+      "index_member": 31
     },
-    "total": 973
+    "total": 946
   },
-  "duration_sec": 440.2,
-  "margin_through": "2026-12-11"
+  "duration_sec": 378.6,
+  "margin_through": "2026-12-14"
 }
