@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15 06:21:38",
+  "generated_at": "2026-12-15 09:12:49",
   "source": "tushare",
   "slice_start": "2016-01-04",
   "slice_end": "2026-10-20",
-  "days": 2659,
-  "data_through": "2026-12-14",
+  "days": 2660,
+  "data_through": "2026-12-15",
   "warnings": [],
-  "factor_ic_through": "2026-11-16",
+  "factor_ic_through": "2026-11-17",
   "factor_panel_rows": 973266,
   "pipeline_version": "0.1.0",
   "calls": {
     "calls": {
       "trade_cal": 3,
-      "daily": 181,
+      "daily": 180,
       "daily_basic": 180,
       "stock_st": 180,
       "margin_detail": 180,
@@ -22,11 +22,11 @@
       "stock_basic": 3,
       "namechange": 2,
       "index_classify": 2,
-      "index_member": 31
+      "index_member": 59
     },
     "attempts": {
       "trade_cal": 3,
-      "daily": 181,
+      "daily": 180,
       "daily_basic": 180,
       "stock_st": 180,
       "margin_detail": 180,
@@ -35,10 +35,10 @@
       "stock_basic": 3,
       "namechange": 2,
       "index_classify": 2,
-      "index_member": 31
+      "index_member": 60
     },
-    "total": 946
+    "total": 973
   },
-  "duration_sec": 378.6,
+  "duration_sec": 718.5,
   "margin_through": "2026-12-14"
 }
