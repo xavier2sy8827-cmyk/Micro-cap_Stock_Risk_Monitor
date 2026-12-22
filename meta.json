@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21 18:48:16",
+  "generated_at": "2026-12-22 09:07:44",
   "source": "tushare",
   "slice_start": "2016-01-04",
   "slice_end": "2026-10-20",
-  "days": 2664,
-  "data_through": "2026-12-21",
+  "days": 2665,
+  "data_through": "2026-12-22",
   "warnings": [],
-  "factor_ic_through": "2026-11-23",
+  "factor_ic_through": "2026-11-24",
   "factor_panel_rows": 973266,
   "pipeline_version": "0.1.0",
   "calls": {
@@ -39,6 +39,6 @@
     },
     "total": 973
   },
-  "duration_sec": 412.1,
-  "margin_through": "2026-12-18"
+  "duration_sec": 393.7,
+  "margin_through": "2026-12-21"
 }
