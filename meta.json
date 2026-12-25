@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25 09:07:45",
+  "generated_at": "2026-12-25 16:25:00",
   "source": "tushare",
   "slice_start": "2016-01-04",
   "slice_end": "2026-10-20",
@@ -39,6 +39,6 @@
     },
     "total": 973
   },
-  "duration_sec": 392.5,
+  "duration_sec": 390.1,
   "margin_through": "2026-12-24"
 }
